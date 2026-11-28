@@ -114,6 +114,70 @@ python3 worldpac_agent.py tools     # list Cotlet.dev tools
 python3 worldpac_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in Worldpac speedDIAL
+
+These are real jobs Worldpac speedDIAL users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in Worldpac speedDIAL account.
+
+### Orders and returns
+
+#### Can ChatGPT or Claude find late and short-shipped orders in Worldpac speedDIAL for me?
+
+Yes. speedDIAL 2.0 shows orders, short ship alerts and proof of delivery. With Cotlet, your agent reads them in your signed-in account and lists orders that are late, short shipped or marked received but not on your shelf, with order number and ETA.
+
+Ask your agent: "Which Worldpac orders are late, short shipped or marked received but not on my shelf? List them with the order number and ETA."
+
+As an API endpoint: Yes. Do the check once with your agent in Cotlet and save it as an endpoint, then call it every morning from n8n, Make or Zapier to get late orders in Slack.
+
+#### Can ChatGPT or Claude list parts I returned to Worldpac speedDIAL that still have no credit?
+
+Yes. speedDIAL 2.0 lets you start and track returns. With Cotlet, your agent reads the Returns screen in your signed-in account and lists parts that have no credit yet, with the return date and the amount.
+
+Ask your agent: "List parts I returned to Worldpac that still have no credit, with the return date and the amount."
+
+As an API endpoint: Yes. Save the returns check as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier.
+
+### Invoices and repair orders
+
+#### Can ChatGPT or Claude match my Worldpac speedDIAL invoices to repair orders?
+
+Partly. speedDIAL 2.0 has an Invoices screen with an Export Invoice list. With Cotlet, your agent reads this month's invoices, matches them to the repair orders in your shop software signed in in the same Cloud Browser and lists orders that came on several invoices.
+
+Ask your agent: "Match this month's Worldpac invoices to my repair orders and list the ones where one order came on several invoices."
+
+As an API endpoint: Yes. Save the monthly match as an endpoint in Cotlet and call it on the first of each month from n8n, Make or Zapier.
+
+### Parts, prices and stock
+
+#### Can ChatGPT or Claude compare Worldpac speedDIAL prices and ETAs with my other suppliers?
+
+Yes. With Cotlet, your agent looks up each part on tomorrow's jobs in your signed-in speedDIAL account and in your other suppliers' sites signed in in the same Cloud Browser. It shows price and ETA side by side and marks the cheapest in stock.
+
+Ask your agent: "Here are the parts on tomorrow's jobs. Show the Worldpac price and ETA next to my other suppliers and mark the cheapest in stock."
+
+As an API endpoint: Yes. Save the price check as an endpoint in Cotlet that takes a list of parts, and call it from n8n, Make or a script.
+
+#### Can ChatGPT or Claude match the part numbers on my list to Worldpac speedDIAL parts?
+
+Yes. speedDIAL 2.0 searches by part number. With Cotlet, your agent searches each number from your sheet in your signed-in account and gives you the matching Worldpac part number, price and stock for each.
+
+Ask your agent: "Take the part numbers on this sheet and find the matching Worldpac part number, price and stock for each."
+
+As an API endpoint: Yes. Save the lookup as an endpoint in Cotlet that takes a list of numbers, and call it from n8n, Make or a script.
+
+#### Can ChatGPT or Claude fill a Worldpac speedDIAL cart with the shelf parts I restock every week?
+
+Yes. With Cotlet, your agent adds the filters, pads and belts you use every week to a cart in your signed-in speedDIAL account and shows you the cart. Nothing is ordered until you say yes, and Cotlet does not pay.
+
+Ask your agent: "Put the filters, pads and belts I use every week into a Worldpac cart. Show it to me before I order."
+
+### Staff logins
+
+#### Can ChatGPT or Claude list who has a Worldpac speedDIAL login at my shop and who has not used it?
+
+Partly. speedDIAL 2.0 has self-service user management. With Cotlet, your agent lists everyone with a login at your shop and who has not used it in 90 days. Removing logins and passwords stay with you, and Cotlet does not store passwords.
+
+Ask your agent: "List everyone who has a speedDIAL login at my shop and who has not used it in 90 days. Remove nobody yet."
+
 ## Questions from Worldpac speedDIAL users
 
 **Does Worldpac speedDIAL have an API?**
